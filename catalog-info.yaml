@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: drawio-templates
+  title: Drawio Templates
+  tags:
+    - cmdb
+    - dail-team
+  annotations:
+    backstage.io/kubernetes-label-selector: 'false'
+    github.com/project-slug: Bunnings-Engineering/drawio-templates
+  namespace: bunnings-engineering
+  description: >-
+    Bunnings DrawIO diagramming templates for use in Confluence
+spec:
+  owner:
+    - group:default/dail-integration-platforms-iop
+    - group:default/dail-integration-platforms
+  type: resource
+  lifecycle: production
